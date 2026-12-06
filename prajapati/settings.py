@@ -79,6 +79,9 @@ if USE_R2_STORAGE:
     INSTALLED_APPS.append("storages")
 
 MIDDLEWARE = [
+     "main.middleware.CSPMiddleware",
+    "django.middleware.security.SecurityMiddleware",
+    "whitenoise.middleware.WhiteNoiseMiddleware",
     "django.middleware.security.SecurityMiddleware",
     "whitenoise.middleware.WhiteNoiseMiddleware",
     "django.contrib.sessions.middleware.SessionMiddleware",

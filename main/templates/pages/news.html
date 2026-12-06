@@ -22,8 +22,8 @@
   <div class="container">
     <div class="filter-scroll">
       <a href="{% url 'news' %}" class="filter-btn {% if not active_category %}active{% endif %}">🗞 सभी खबरें</a>
-      {% for cat in categories %}
-      <a href="{% url 'news' %}?category={{ cat|urlencode }}" class="filter-btn {% if active_category == cat %}active{% endif %}">
+      {% for slug, cat in categories %}
+      <a href="{% url 'news' %}?category={{ slug|urlencode }}" class="filter-btn {% if active_category == cat %}active{% endif %}">
         {% if cat == "रायबरेली" %}📍{% elif cat == "कुम्हार समाज" %}🏺{% else %}👥{% endif %}
         {{ cat }}
       </a>

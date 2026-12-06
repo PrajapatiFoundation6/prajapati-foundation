@@ -6,7 +6,7 @@ import threading
 import requests as http
 from datetime import timedelta
 from django.utils import timezone
-from .news_sources import CATEGORY_ORDER, RETENTION_DAYS
+from .news_sources import CATEGORY_ORDER, RETENTION_DAYS, CAT_RAEBARELI, CAT_PRAJAPATI, CAT_KUMHAR
 from django.conf import settings
 from django.contrib import messages
 from django.core.paginator import Paginator
@@ -445,3 +445,9 @@ def fund_usage(request):
         "active_type": kind,
         "extra_qs": f"&type={kind}" if kind else "",
     })
+CATEGORY_SLUGS = {
+    "raebareli": CAT_RAEBARELI,
+    "prajapati": CAT_PRAJAPATI,
+    "kumhar": CAT_KUMHAR,
+}
+SLUG_BY_CAT = {v: k for k, v in CATEGORY_SLUGS.items()}

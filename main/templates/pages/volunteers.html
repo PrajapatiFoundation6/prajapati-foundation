@@ -2,8 +2,7 @@
 {% load static %}
 
 {% block title %}Our Volunteers | Prajapati Foundation{% endblock %}
-{% block meta_description %}<meta name="description" content="Samaj ke karyakram me sahyog karne ke liye join kare">{% endblock %}
-{% block extra_css %}
+<meta name="description" content="Prajapati Foundation ke volunteers, jo samaj ki seva ke liye apna waqt aur mehnat dete hain. Aap bhi volunteer banein aur judein.">{% block extra_css %}
 <link rel="stylesheet" href="{% static 'assets/css/about.css' %}">
 {% endblock %}
 
@@ -23,7 +22,7 @@
       {% for v in volunteers %}
       <div class="volunteer-card reveal">
         <img src="{{ v.photo.url }}" alt="{{ v.name }}">
-        <h4>{{ v.name }}</h4>
+        <h2>{{ v.name }}</h2>
         <p class="v-city">📍 {{ v.city }}</p>
         <span class="v-contribution">{{ v.contribution|truncatechars:30 }}</span>
       </div>

@@ -35,7 +35,7 @@
 }
 .gallery-card:hover .gallery-overlay{ opacity:1; }
 
-.gallery-overlay h4{ color:#fff; font-size:14.5px; margin-bottom:8px; }
+.gallery-overlay h2{ color:#fff; font-size:14.5px; margin-bottom:8px; }
 
 .gallery-overlay-btns{ display:flex; gap:8px; }
 .view-btn, .download-btn{

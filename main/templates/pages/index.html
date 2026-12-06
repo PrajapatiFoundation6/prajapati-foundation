@@ -2,8 +2,7 @@
 {% load static %}
 
 {% block title %}{{ site.name }} {{ site.city }} | {{ site.name_hi }} — Kumhar Samaj{% endblock %}
-{% block meta_description %}<meta name="description" content="{{ site.name }} ({{ site.name_hi }}), {{ site.city }} — Kumhar samaj ke liye official sanstha. Education support, kala sanrakshan, artisan support. Donate ya volunteer banein.">{% endblock %}
-
+{% block meta_description %}<meta name="description" content="{{ site.name }} {{ site.city }} — Kumhar samaj ke liye education support, kala sanrakshan aur artisan support. Donate ya volunteer banein.">{% endblock %}
 {% block extra_css %}
 <link rel="stylesheet" href="{% static 'assets/css/home.css' %}">
 {% endblock %}
@@ -23,6 +22,7 @@
       <a href="{% url 'join' %}" class="ql-btn {% if request.resolver_match.url_name == 'join' %}active{% endif %}">🤝 Join Us</a>
       <a href="{% url 'donation' %}" class="ql-btn ql-btn-donate {% if request.resolver_match.url_name == 'donation' %}active{% endif %}">💚 Donate</a>
       <a href="{% url 'contact' %}" class="ql-btn {% if request.resolver_match.url_name == 'contact' %}active{% endif %}">☎️ Contact</a>
+      <a href="{% url 'fund_usage' %}" class="ql-btn {% if request.resolver_match.url_name == 'fund_usage' %}active{% endif %}">📊 Fund Usage</a>
     </div>
   </div>
 </div>

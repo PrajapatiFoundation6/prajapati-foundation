@@ -2,7 +2,7 @@
 {% load static %}
 
 {% block title %}Gallery | Prajapati Foundation{% endblock %}
-{% block meta_description %}<meta name="description" content="Prajapati Foundation ke community events aur programs ki photos.">{% endblock %}
+<meta name="description" content="Prajapati Foundation ke community events, programs aur special moments ki photos. Samaj ki gatividhiyon ki jhalak yahan dekhein.">
 {% block extra_css %}
 <link rel="stylesheet" href="{% static 'assets/css/gallery.css' %}">
 {% endblock %}
@@ -33,7 +33,7 @@
         <img src="{{ img.image.url }}" alt="{{ img.title }}" loading="lazy">
 
         <div class="gallery-overlay">
-          <h4>{{ img.title }}</h4>
+          <h2>{{ img.title }}</h2>
           <div class="gallery-overlay-btns">
             <a href="{{ img.image.url }}" target="_blank" class="view-btn" onclick="event.stopPropagation()">👁 View</a>
             <a href="{{ img.image.url }}" download="{{ img.title }}" class="download-btn" onclick="event.stopPropagation()">⬇ Save</a>

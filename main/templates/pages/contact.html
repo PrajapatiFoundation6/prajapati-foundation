@@ -94,8 +94,8 @@
     </div>
     <div class="social-grid reveal">
       <a href="mailto:info@prajapatifoundation.org" class="social-card sc-mail"><span class="s-icon">✉️</span><span>Email</span></a>
-      <a href="https://instagram.com" target="_blank" rel="noopener" class="social-card sc-instagram"><span class="s-icon">📸</span><span>Instagram</span></a>
-      <a href="https://facebook.com" target="_blank" rel="noopener" class="social-card sc-facebook"><span class="s-icon">👥</span><span>Facebook</span></a>
+      {% if site.instagram_url %}<a href="{{ site.instagram_url }}" target="_blank" rel="noopener me" class="social-card sc-instagram"><span class="s-icon">📸</span><span>Instagram</span></a>{% endif %}
+      {% if site.facebook_url %}<a href="{{ site.facebook_url }}" target="_blank" rel="noopener me" class="social-card sc-facebook"><span class="s-icon">👥</span><span>Facebook</span></a>{% endif %}
       <a href="https://wa.me/919839882438" target="_blank" rel="noopener" class="social-card sc-whatsapp"><span class="s-icon">💬</span><span>WhatsApp</span></a>
     </div>
   </div>

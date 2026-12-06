@@ -74,7 +74,7 @@
   margin:0 auto 10px;
 }
 
-.volunteer-card h4{ font-size:14px; margin-bottom:4px; }
+.volunteer-card h2{ font-size:14px; margin-bottom:4px; }
 .v-city{ font-size:12px; color:var(--ink-3); margin-bottom:6px; }
 .v-contribution{
   display:inline-block;
