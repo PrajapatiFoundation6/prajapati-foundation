@@ -417,7 +417,13 @@ def artisan_support(request):
 from django.views.decorators.cache import cache_page
 @cache_page(60 * 15)
 @cache_page(60 * 15)
-def gallery(request): ...
+def gallery(request):
+    qs = GalleryImage.objects.order_by("-uploaded_at")
+    page_obj = Paginator(qs, GALLERY_PAGE_SIZE).get_page(request.GET.get("page"))
+    return render(request, "pages/gallery.html", {
+        "images": page_obj,
+        "page_obj": page_obj,
+    })
 FUND_REPORT_PAGE_SIZE = 12
 
 
