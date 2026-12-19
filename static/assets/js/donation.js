@@ -42,9 +42,10 @@ async function payNow() {
   var name   = (document.getElementById('donor_name').value || '').trim();
   var email  = (document.getElementById('donor_email').value || '').trim();
   var amount = Math.floor(Number(document.getElementById('amount').value));
-  var showPublic = !!document.getElementById('show_public').checked;
+  var showPublicEl = document.getElementById('show_public');
+  var showPublic = showPublicEl ? showPublicEl.checked : false;
 
-  if (!name) { alert('Kripya apna naam darj karein.'); return; }
+  if (name.length < 2) { alert('Kripya apna poora naam darj karein.'); return; }
   if (!amount || amount < 1 || amount > 1000000) { alert('Kripya ₹1 se ₹10,00,000 ke beech valid amount darj karein.'); return; }
   if (typeof Razorpay === 'undefined') { alert('Payment system load nahi hua. Page refresh karke try karein.'); return; }
 

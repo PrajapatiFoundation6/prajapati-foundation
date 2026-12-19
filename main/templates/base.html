@@ -10,7 +10,7 @@
 <meta name="description" content="Prajapati Foundation — Kumhar samaj ke utthan ke liye samarpit ek sanstha. Education, art preservation aur community programs.">
 {% endblock %}
 
-<link rel="canonical" href="https://www.prajapatifoundation.in{{ request.path }}">
+<link rel="canonical" href="https://www.prajapatifoundation.in{{ request.path }}{% if page_obj and page_obj.number > 1 %}?page={{ page_obj.number }}{% endif %}">
 <title>{% block title %}Prajapati Foundation{% endblock %}</title>
 
 <!-- Favicons: root_files folder se seedha serve hote hain -->
