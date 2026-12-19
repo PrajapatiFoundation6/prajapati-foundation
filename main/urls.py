@@ -17,4 +17,5 @@ urlpatterns = [
     path('cron/fetch-news/', views.cron_fetch_news, name='cron_fetch_news'),
     path('cron/fetch-schemes/', views.cron_fetch_schemes, name='cron_fetch_schemes'),
     path('artisan-support/', views.artisan_support, name='artisan_support'),
+    path('healthz/', views.healthz, name='healthz'),
 ]

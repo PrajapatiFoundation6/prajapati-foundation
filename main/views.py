@@ -7,7 +7,7 @@ from django.conf import settings
 from django.contrib import messages
 from django.core.paginator import Paginator
 from django.db import connections
-from django.http import JsonResponse
+from django.http import JsonResponse,HttpResponse
 from django.shortcuts import redirect, render
 from django.utils import timezone
 from django.views.decorators.csrf import csrf_exempt
@@ -319,3 +319,5 @@ def artisan_support(request):
         "categories": GovScheme.CATEGORY_CHOICES,
         "active_category": category,
     })
+def healthz(request):
+    return HttpResponse("ok", content_type="text/plain")
